@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "genkit:ui": "genkit start -- npx tsx --watch src/index.ts"
   },
   "repository": {
     "type": "git",
@@ -21,5 +22,9 @@
   "devDependencies": {
     "tsx": "^4.20.3",
     "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@genkit-ai/googleai": "^1.15.5",
+    "genkit": "^1.15.5"
   }
 }
